@@ -148,6 +148,8 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
 
 <sub><i>Tech stack: React, Axios, Tanstack Query, React-DnD, Shopify Polaris, Shopify Liquid, Tailwind, ESLint, Prettier</i></sub>
 
+---
+
 <table width="100%">
   <thead>
     <tr>
