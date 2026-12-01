@@ -148,15 +148,24 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
 
 <sub><i>Tech stack: React, Axios, Tanstack Query, React-DnD, Shopify Polaris, Shopify Liquid, Tailwind, ESLint, Prettier</i></sub>
 
-## EDUCATION
-
-**Minsk College of Business** &nbsp;·&nbsp; `Sep 2018 – Mar 2022`
-
-Bachelor's in Software and Information Technology, Software Engineering (Algorithms and Data Structures)
-
-## LANGUAGES
-
-| | |
-|:--|:--|
-| **ENGLISH** | Upper-Intermediate (B2) |
-| **RUSSIAN** | Native |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="62%">EDUCATION</th>
+      <th align="left" width="38%">LANGUAGES</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <b>Minsk College of Business</b><br>
+        Sep 2018 – Mar 2022<br>
+        <sub>Bachelor's in Software and Information Technology, Software Engineering (Algorithms and Data Structures)</sub>
+      </td>
+      <td valign="top">
+        <b>ENGLISH</b> &nbsp;&nbsp; Upper-Intermediate (B2)<br>
+        <b>RUSSIAN</b> &nbsp;&nbsp; Native
+      </td>
+    </tr>
+  </tbody>
+</table>
