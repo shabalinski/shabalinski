@@ -8,13 +8,9 @@ Minsk, Belarus &nbsp;·&nbsp; [a.shabalinski@gmail.com](mailto:a.shabalinski@gma
 
 </div>
 
-&nbsp;
-
 ## PROFILE
 
 Lead/Senior Software Engineer with 6+ years of experience building and scaling software products across startups and enterprise environments. Combining deep Frontend expertise in React and TypeScript with hands-on Backend, Cloud Infrastructure and AI/RAG engineering experience. Experienced in owning technical architecture, leading engineering initiatives, mentoring developers and delivering products from concept to production. I believe great engineering goes beyond writing code, but understanding people and business problems, making thoughtful technical decisions, and taking ownership of outcomes. I leverage AI-assisted development to accelerate execution while maintaining engineering quality, reliability and long-term maintainability.
-
-&nbsp;
 
 ## SKILLS
 
@@ -30,8 +26,6 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
 | **Build & Tooling** | Vite, Webpack, yarn, pnpm, ESLint, Prettier, Nx, Rollup, Rolldown, Biome, Oxc, Turborepo |
 | **Libraries** | Zustand, Tanstack, Redux, RxJS, MobX, Pinia, Forms, Zod, Yup, Motion, Recharts, Nivo, D3 |
 
-&nbsp;
-
 ## EXPERIENCE
 
 <h3>
@@ -40,8 +34,6 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
   <img alt="Spiral Scout LLC — Jun 2022 – Oct 2026. Software outstaffing company · 4 years 4 months · San Francisco, CA – Remote" src="assets/company-spiral-scout-llc-light.svg" width="100%">
 </picture>
 </h3>
-
-<br>
 
 <h4>
 <picture>
@@ -58,8 +50,6 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
 
 <sub><i>Tech stack: TypeScript, React, Redux, Backbone, WCAG, axe-core, Playwright, Draft.js, Actions, Webpack, Storybook</i></sub>
 
-<br>
-
 <h4>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/role-sourcing-value-dark.svg">
@@ -74,8 +64,6 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
 - Raised test coverage from 45% to 80% and extracted a Storybook UI Kit with living docs and visual regression tests, giving the team a safer, faster way to ship UI.
 
 <sub><i>Tech stack: TypeScript, Nest, Postgres, Prisma, LangChain, React, Redux/RTK, Nivo, D3, ESBuild, SWC, Jest, RTL, GA</i></sub>
-
-<br>
 
 <h4>
 <picture>
@@ -92,8 +80,6 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
 
 <sub><i>Tech stack: TypeScript, Nest, PostgreSQL, Redis, TypeORM, Vue, Pinia, TanStack Query, Webhooks, GraphQL, AWS</i></sub>
 
-<br>
-
 <h4>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/role-amply-dark.svg">
@@ -108,8 +94,6 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
 
 <sub><i>Tech stack: TypeScript, Nest, PostgreSQL, Knex, React Native, Expo, Zustand, Tanstack Query, SQLite, AWS</i></sub>
 
-<br>
-
 ---
 
 <h3>
@@ -118,8 +102,6 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
   <img alt="Start Matter — Jun 2021 – Jun 2022. Software outsourcing company · 1 year · Homel, Belarus – Remote" src="assets/company-start-matter-light.svg" width="100%">
 </picture>
 </h3>
-
-<br>
 
 <h4>
 <picture>
@@ -134,8 +116,6 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
 
 <sub><i>Tech stack: TypeScript, Next, React, Axios, Redux, Redux-Saga, React-DnD, Tailwind CSS, Lodash, SCSS, ESLint</i></sub>
 
-<br>
-
 ---
 
 <h3>
@@ -144,8 +124,6 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
   <img alt="Upify — Jun 2020 – Jun 2021. Startup company · 1 year · Tel Aviv, Israel – Remote" src="assets/company-upify-light.svg" width="100%">
 </picture>
 </h3>
-
-<br>
 
 <h4>
 <picture>
@@ -159,8 +137,6 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
 
 <sub><i>Tech stack: TypeScript, Node, Nest, MongoDB, Mongoose, BullMQ, React, MobX, Shopify Liquid, Shopify Polaris</i></sub>
 
-<br>
-
 <h4>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/role-easy-coming-soon-dark.svg">
@@ -172,15 +148,11 @@ Lead/Senior Software Engineer with 6+ years of experience building and scaling s
 
 <sub><i>Tech stack: React, Axios, Tanstack Query, React-DnD, Shopify Polaris, Shopify Liquid, Tailwind, ESLint, Prettier</i></sub>
 
-&nbsp;
-
 ## EDUCATION
 
 **Minsk College of Business** &nbsp;·&nbsp; `Sep 2018 – Mar 2022`
 
 Bachelor's in Software and Information Technology, Software Engineering (Algorithms and Data Structures)
-
-&nbsp;
 
 ## LANGUAGES
 
